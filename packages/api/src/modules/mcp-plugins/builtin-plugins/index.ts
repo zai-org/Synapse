@@ -8,6 +8,7 @@ import { githubSeed } from "./github/index.js"
 import { gitlabSeed } from "./gitlab/index.js"
 import { mijiaSeed } from "./mijia/index.js"
 import { firecrawlSeed } from "./firecrawl/index.js"
+import { flooSeed } from "./floo/index.js"
 import { notionSeed } from "./notion/index.js"
 import { xhsSeed } from "./xhs/index.js"
 import { bilibiliSeed } from "./bilibili/index.js"
@@ -66,6 +67,7 @@ export const builtinSeeds: BuiltinOrgSeed[] = [
   amapSeed,
   githubSeed,
   gitlabSeed,
+  flooSeed,
   zAiSeed,
   ...(mijiaEnabled ? [mijiaSeed] : []),
   ...(figmaEnabled && figmaCredentialed ? [figmaSeed] : []),
